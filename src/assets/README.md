@@ -1,0 +1,1 @@
+Place hero-food.jpg, chef.jpg, menu1.jpg ... menu6.jpg in this folder. They are referenced in the code at /assets/<name>.
